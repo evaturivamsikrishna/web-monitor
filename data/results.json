@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-05T20:09:14.877477",
+  "timestamp": "2026-12-06T06:47:51.021178",
   "sites": [
     {
       "site_id": "primary",
       "site_name": "Primary Site",
       "base_url": "https://httpbin.org/",
-      "last_check": "2026-12-05T20:09:14.877341",
+      "last_check": "2026-12-06T06:47:51.021080",
       "total_urls": 0,
       "broken_count": 0,
       "timeout_count": 0,
